@@ -27,11 +27,15 @@ These repositories are where I think in public. They follow one thread: end-to-e
 
 ## Currently working on
 
+- **[injin-mcp](https://github.com/Shad0w-Farm/injin-mcp).** The governed engine for AI security agents: an MCP server where every scan passes a scope gate, intrusive steps wait for a human, and every action lands in a tamper-evident audit log.
 - **Securing AI systems.** LLM security and context engineering - prompt injection, tool misuse, poisoned context. Securing the "brain" and the "senses" of an agent so it doesn't become a high-speed vulnerability generator.
 - **Agentic DevSecOps.** An SDLC where agents write, review, and ship code inside guardrails: sandboxed CI/CD, MCP servers, LangChain pipelines, autonomous agents with security consultants in the loop.
 - **The architect's path.** Moving from securing one product to designing systems where security is a property, not a phase - and writing down what I learn on the way.
 
 ## Selected work
+
+**[injin-mcp](https://github.com/Shad0w-Farm/injin-mcp)** · *flagship*
+Let AI run security assessments without letting it off the leash. 20+ open-source scanners behind a scope gate, human approvals and a keyed audit chain, with results in a typed security ontology that explains attack paths and risk. Python, FastMCP, Kubernetes-ready, Apache-2.0.
 
 **[Application-Security](https://github.com/Shad0w-Farm/Application-Security)**
 End-to-end application security, from secure design by threat modeling to secure deployment. The reference I wish I'd had when I started: what to do at each SDLC stage, and why.
@@ -73,11 +77,6 @@ None of this is a religious position. It's the set of controls I've watched fail
 ## Activity
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shad0w-Farm&theme=github-dark-blue&hide_border=true&v=2" height="165" alt="Contribution streak" />
-
-## Live projects
-
-[![Live Demo](https://img.shields.io/badge/🛡️_Live_Demo-AI_Safety_Playground-4493f8)](https://huggingface.co/spaces/YOUR-HF-USERNAME/safety-playground)
-[![Self-Healing CI/CD](https://img.shields.io/badge/🔁_Live_Pipeline-Self--Healing_CI%2FCD-2ea043)](https://github.com/Shad0w-Farm/self-healing-cicd)
 
 ## Languages & tools across my repos
 
